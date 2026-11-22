@@ -11,6 +11,7 @@ I build AI tools for the people who use them day to day. At Cassava Technologies
 | [StoreBridge](https://github.com/PAPA-CHUWE/storebridge) | Follow a supplier listing into an AI-assisted product draft, then through Saleor to the Next.js storefront. The README maps the implemented flow and the roadmap. |
 | [VektorCode](https://github.com/PAPA-CHUWE/vektorcode) | A Python coding agent that connects to an OpenAI-compatible endpoint to inspect a project, edit files, and run tests. |
 | [Climate Risk & Health Prediction](https://github.com/PAPA-CHUWE/Climate-Risk-and-Health-Prediction-Challenge) | A Zindi project exploring how climate and health data can help predict climate-sensitive mortality in Uganda. |
+| [Batch-Harbor](https://github.com/PAPA-CHUWE/Batch-Harbor) | A data engineering platform for supplier feed ingestion, schema mapping and review, replayable pipelines, and inventory analytics. |
 
 ## Skills
 
