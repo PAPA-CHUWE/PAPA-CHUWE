@@ -25,10 +25,6 @@ I’m Terrence Chuwe, an AI Engineer and Software Engineer focused on designing,
 
 ## Engineering stack
 
-<p align="center">
-  <img src="assets/engineering-stack.png" alt="Engineering stack across AI and model systems, backend and applications, data and infrastructure, and automation and vision." width="100%">
-</p>
-
 **AI & model systems** · LLM inference · RAG · embeddings · AI agents · model evaluation · NVIDIA GPU deployment · LangChain · LiteLLM · OpenAI and Anthropic APIs
 
 **Backend & applications** · Python · FastAPI · Java · Spring Boot · Node.js · React · Next.js · TypeScript · Flutter · REST APIs
