@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="190" viewBox="0 0 480 190">
-  <rect x="1" y="1" width="478" height="188" rx="16" fill="#fffaf2" stroke="#d7d8d2" stroke-width="2"/>
-  <rect x="24" y="24" width="54" height="54" rx="12" fill="#10263d"/>
-  <text x="51" y="61" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#ffffff">{&lt;/&gt;}</text>
-  <text x="96" y="61" font-family="Georgia,serif" font-size="29" font-weight="700" fill="#101820">VektorCode</text>
-  <text x="24" y="112" font-family="Arial,sans-serif" font-size="17" fill="#263746">An AI-powered coding assistant for software development teams.</text>
-  <rect x="24" y="164" width="66" height="5" rx="2.5" fill="#10263d"/>
-</svg>
