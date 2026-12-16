@@ -40,7 +40,7 @@ I’m Terrence Chuwe, an AI Engineer and Software Engineer focused on designing,
 ## GitHub activity
 
 <p align="center">
-  <img src="assets/github-activity.png" alt="GitHub contribution activity, repository highlights, and most used programming languages for PAPA-CHUWE." width="100%">
+  <img src="https://github-readme-stats.vercel.app/api?username=PAPA-CHUWE&show_icons=true&hide_border=true&bg_color=fffaf2&title_color=10263d&text_color=263746&icon_color=08764b" alt="Terrence's GitHub statistics">
 </p>
 
 ## Certifications
