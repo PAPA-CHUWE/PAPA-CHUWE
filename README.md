@@ -37,6 +37,12 @@ I’m Terrence Chuwe, an AI Engineer and Software Engineer focused on designing,
 
 **Automation & computer vision** · UiPath · Power Automate · YOLO · ByteTrack · OCR · document ingestion · workflow design · financial reconciliation
 
+## System architecture
+
+<p align="center">
+  <img src="assets/system-architecture.gif" alt="Animated system architecture showing data sources flowing through ingestion, processing, an AI engine, an API gateway, and applications, with vector database and monitoring connections." width="100%">
+</p>
+
 ## GitHub activity
 
 <p align="center">
